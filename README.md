@@ -12,6 +12,11 @@
 [![JWT](https://img.shields.io/badge/Auth-JWT_Bearer-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
 [![YouTube](https://img.shields.io/badge/Demo-YouTube_Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLUi2pKT-Pmgjt-DX94MTgwbrpVOYUtVYd)
 
+<p>
+  <strong>🌐 Ngôn ngữ / Language:</strong>
+  <strong>Tiếng Việt</strong> | <a href="./README.en.md">English</a>
+</p>
+
 </div>
 
 ---
